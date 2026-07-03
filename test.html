@@ -3,17 +3,114 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Log in page</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Мой первый проект</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+    .hero{
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        padding: 76px;
+    } 
+    body{
+        padding-top: 78px;
+    }
+   
+    </style>
 </head>
-<body class="bg-light">
-    <form class="container border rounded " style="text-align: center;">
-        <h3>Log in</h3>
-        <input type="email" class="form-control mb-3" placeholder="Enter your email">
-        <input type="password" class="form-control mb-3" placeholder="Ender your password">
-        <button type="submit" class="btn btn-primary w-100">submit</button>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">Мой сайт</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link active" aria-current="page" href="#">Главная</a>
+        <a class="nav-link" href="#">Услуги</a>
+        <a class="nav-link" href="#">Портфолио</a>
+        <a class="nav-link" href="#" tabindex="-1" aria-disabled="true">Контакты</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main>
+    <section>
+        <div class="text-white bg-info text-center hero">
+            <h1 class="mb-4 fw-bold display-4">Добро Пожаловать!</h1>
+            <p class="mb-4 lead">Это мой первый проект с Bootstrap 5</p>
+            <a href="othersite.html" class="btn btn-light btn-lg">Начать</a>
+        </div>
+    </section>
+    <section class="hero2 py-5">
+        <div class="container"> 
+            <h2 class="text-center fw-bold py-5">Услуги</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow ">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Дизайн</h5>
+                            <p class="card-text text-muted">Создание красивого и функционального дизайна для вашего сайта.</p>
+                        </div>
+                        <div class="card-footer border-0 bg-white text-body-secondary">
+                            <a href="#" class="btn btn-primary btn-sm w-100">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow ">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Разборка</h5>
+                            <p class="card-text text-muted">Качественная разработка веб-приложенний на современный технологиях.</p>
+                        </div>
+                        <div class="card-footer border-0 bg-white text-body-secondary">
+                            <a href="#" class="btn btn-primary btn-sm w-100">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow ">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Поддержка</h5>
+                            <p class="card-text text-muted">Создание красивого и функционального дизайна для вашего сайта.</p>
+                        </div>
+                        <div class="card-footer border-0 bg-white text-body-secondary">
+                            <a href="#" class="btn btn-primary btn-sm w-100">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>    
+    <section class="bg-light py-5">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-5">Портфолио</h2>
+            <div class="row"> 
+                <div class="col-lg-6">
+                    <div class="alert alert-info border-5" role="alert">
+                        <strong>Проект 1:</strong>Описание вашего проекта
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="alert alert-success border-5" role="alert">
+                        <strong>Проект 1:</strong>Описание вашего проекта
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
 
-    </form>
-    
+    </section>
+</main>
+<footer></footer>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
+
 </html>
